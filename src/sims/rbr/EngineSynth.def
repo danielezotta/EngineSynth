@@ -1,0 +1,3 @@
+LIBRARY EngineSynth
+EXPORTS
+	RBR_CreatePlugin

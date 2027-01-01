@@ -1,0 +1,12 @@
+* text=auto
+
+# Windows scripts and MSVC inputs keep CRLF
+*.ps1 text eol=crlf
+*.def text eol=crlf
+
+# Binary assets
+*.wav binary
+*.pdf binary
+*.png binary
+*.dll binary
+*.exe binary
